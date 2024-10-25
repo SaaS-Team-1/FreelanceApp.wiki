@@ -1,16 +1,20 @@
 
 # Pages Overview:
+## Side bar:
+### Profile sumamry
+### Logout
+### Navigate between pages: Home, profile, settings, my posted gigs, chat, notifications, schedule, wallet, portofilio
+
 ## Home page: 
 * ###  Search bar with filters: filter by location, date, category, price, remove/in-person, urgency | if no filter selected --> recommended gigs
-* ###  Gigs feed (when click on gig --> shows details of gig with possibility to propose yourself)
-* ###  Hover over gig to see details without clicking or make sure the overview contains a lot of info
+* ###  Gigs feed (when click on gig --> popup shows details of gig with possibility to propose yourself)
 * ###  Overview of your own posted gigs (when click on see  more --> goes to my posted gigs page)
 * ###  Add gig button (pop up with detials when clicked)
-* ###  Notifications (scroll tab)
+* ###  Notifications overview (scroll tab)
 
 ## My posted gigs: 
 * ### See all posted gigs with full details: title, price, description, categories, deadline/timeframe of gig, urgency, remote/in-person
-* ### status tags for gigs ("In Progress," "Completed," "Awaiting Review")
+* ### status tags for gigs ("Awaiting assigning," "Assigned," "Completed", "Closed")
 * ### Edit or delete gig
 * ### See list of interested people (people who proposed themselves for that gig)
 * ### Button to assign gig to chosen person and proceed with payment
@@ -36,3 +40,7 @@
 ## Single gig: when you click on a gig from notifications or on the home page, you see gig details
 
 ## Settings
+### Account settings: see email, change password, delete account, log out
+### Privacy Settings: profile searchability, visisbility
+### App settings: dark mode, notifications
+### Leave feedback
