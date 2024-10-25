@@ -1,9 +1,9 @@
 
 # Pages Overview:
 ## Side bar:
-### Profile sumamry
-### Logout
-### Navigate between pages: Home, profile, settings, my posted gigs, chat, notifications, schedule, wallet, portofilio
+* ### Profile sumamry
+* ### Logout
+* ### Navigate between pages: Home, profile, settings, my posted gigs, chat, notifications, schedule, wallet, portofilio
 
 ## Home page: 
 * ###  Search bar with filters: filter by location, date, category, price, remove/in-person, urgency | if no filter selected --> recommended gigs
@@ -31,16 +31,16 @@
 * ### Top bar where you can see whether this gig has been assigned to you / you have assigned this gig to this person / you have proposed youself to do this gig but owner hasnt accepted pr declined
 
 ## Profile
-### See and edit your own profile (picture, bio, skills, languages, city)
-### See rating 
-### Portfolio and edit it
-### Public profile
-### Wallet: see balance, see pending transactions (for gigs assigned to you but isnt completed yet) see transaction history, wwithdraw or deposit
+* ### See and edit your own profile (picture, bio, skills, languages, city)
+* ### See rating 
+* ### Portfolio and edit it
+* ### Public profile
+* ### Wallet: see balance, see pending transactions (for gigs assigned to you but isnt completed yet) see transaction history, wwithdraw or deposit
 
 ## Single gig: when you click on a gig from notifications or on the home page, you see gig details
 
 ## Settings
-### Account settings: see email, change password, delete account, log out
-### Privacy Settings: profile searchability, visisbility
-### App settings: dark mode, notifications
-### Leave feedback
+* ### Account settings: see email, change password, delete account, log out
+* ### Privacy Settings: profile searchability, visisbility
+* ### App settings: dark mode, notifications
+* ### Leave feedback
