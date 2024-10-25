@@ -3,6 +3,11 @@
 The frontend is written in React, built by Vite, and tested with Cypress. This wiki provides an overview of each key folder and file in the project to help new developers understand the structure, making it easier to know where to add or modify components.
 
 ---
+## Running the tests
+
+With the emulator running in another terminal screen (`npm run dev` in the source directory) run `npm run cy:open` in the frontend directory.
+
+---
 
 ## Project Structure
 
